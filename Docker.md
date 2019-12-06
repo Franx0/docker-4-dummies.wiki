@@ -5,8 +5,8 @@
 [Mac](https://download.docker.com/mac/stable/Docker.dmg)
 [Windows](https://download.docker.com/win/stable/InstallDocker.msi)  
 
-* **Run container with volume** *
-docker run -v your_data_volume:/shared -it -p 3000:3000 your_project_container bash
+* **Run container with volume** *  
+`docker run -v your_data_volume:/shared -it -p 3000:3000 your_project_container bash`  
 * **Stop all running containers**  
 `docker stop $(docker ps -a -q)`  
 * **Remove all stopped containers**  
