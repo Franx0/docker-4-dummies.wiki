@@ -4,8 +4,6 @@
 [Ubuntu](https://www.digitalocean.com/community/tutorials/como-instalar-y-usar-docker-en-ubuntu-16-04-es)
 [Mac](https://download.docker.com/mac/stable/Docker.dmg)
 [Windows](https://download.docker.com/win/stable/InstallDocker.msi)  
-> Install Docker compose (only ubuntu)
-[Docker compose](https://docs.docker.com/compose/install/)  
 
 * **Run container with volume** *
 docker run -v your_data_volume:/shared -it -p 3000:3000 your_project_container bash
