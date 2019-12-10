@@ -1,12 +1,17 @@
 <center><img src="http://blog.phusion.nl/wp-content/uploads/2013/11/docker.png" width="233" height="196" alt="Docker"></center>  
 
+## Docker Doc
+[Docker] (https://docs.docker.com/get-started)
+
 ## Install Docker
 [Ubuntu](https://www.digitalocean.com/community/tutorials/como-instalar-y-usar-docker-en-ubuntu-16-04-es)
 [Mac](https://download.docker.com/mac/stable/Docker.dmg)
 [Windows](https://download.docker.com/win/stable/InstallDocker.msi)  
 
+* **Build image** *  
+`docker build -t your_image_name dir_of_your_dockerfile` 
 * **Run container with volume** *  
-`docker run -v your_data_volume:/shared -it -p 3000:3000 your_project_container bash`  
+`docker run -v your_data_volume:/shared -it -p 3000:3000 your_project_container`  
 * **Stop all running containers**  
 `docker stop $(docker ps -a -q)`  
 * **Remove all stopped containers**  
