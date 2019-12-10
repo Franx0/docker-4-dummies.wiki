@@ -10,9 +10,9 @@
 
 
 ## Useful commands  
-* **Build image** *  
+* **Build image**  
 `docker build -t your_image_name dir_of_your_dockerfile` 
-* **Run container with volume** *  
+* **Run container with volume**  
 `docker run -v your_data_volume:/shared -it -p 3000:3000 your_project_container`  
 * **Stop all running containers**  
 `docker stop $(docker ps -a -q)`  
