@@ -8,6 +8,8 @@
 [Mac](https://download.docker.com/mac/stable/Docker.dmg)
 [Windows](https://download.docker.com/win/stable/InstallDocker.msi)  
 
+
+## Useful commands  
 * **Build image** *  
 `docker build -t your_image_name dir_of_your_dockerfile` 
 * **Run container with volume** *  
